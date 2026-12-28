@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18121f">
+  <title>Resumable Slack and Jira Ingestion | Hemanth S Vas</title>
+  <meta name="description" content="I built Slack and Jira connectors and made progress durable so a failed sync could resume from a checkpoint.">
+  <link rel="canonical" href="https://hemanthsreenivas.github.io/resumable-ingestion.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Resumable Slack and Jira Ingestion | Hemanth S Vas">
+  <meta property="og:description" content="I built Slack and Jira connectors and made progress durable so a failed sync could resume from a checkpoint.">
+  <meta property="og:url" content="https://hemanthsreenivas.github.io/resumable-ingestion.html">
+  <meta property="og:image" content="https://hemanthsreenivas.github.io/hemanth.jpg">
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="./" aria-label="Hemanth S Vas, home">HEMANTH<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./#work">Work</a>
+        <a href="./#experience">Experience</a>
+        <a href="./#writing">Writing</a>
+        <a href="https://github.com/HemanthSreenivas">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="story wrap" id="main">
+    <article>
+      <header class="story-header">
+        <a href="./#work" class="text-link"><span aria-hidden="true">←</span> Selected work</a>
+        <p class="eyebrow">Company project / PromptIQ Technologies</p>
+        <h1>Resumable Slack and Jira Ingestion</h1>
+        <p class="dek">I built Slack and Jira connectors and made progress durable so a failed sync could resume from a checkpoint.</p>
+      </header>
+      <div class="story-meta">
+        <p><span>Period</span> 2025–2026</p>
+        <p><span>Tools</span> Airbyte CDK, Temporal, Docker, Python</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-body">
+          <section>
+            <h2>Why a checkpoint mattered</h2>
+            <p>Long-running ingestion can fail halfway through a sync. A retrieval system needs a clear record of how far a source has been read, particularly when Slack and Jira are changing between runs.</p>
+          </section>
+          <section>
+            <h2>The decision I made</h2>
+            <p>I used Airbyte CDK to build standalone Dockerized connectors and Temporal to manage the sync workflow. I designed incremental sync around persisted state, with mid-sync checkpointing and crash recovery. That kept the connector runtime separate from orchestration.</p>
+          </section>
+          <section>
+            <h2>How I checked it</h2>
+            <p>I added automated coverage for the ingestion pipeline and documented setup and operating behavior. For a handoff, the most useful detail is knowing where a checkpoint lives and what progress a retry can recover.</p>
+          </section>
+        </div>
+        <aside class="story-aside">
+          <h2>Project links</h2>
+          <ul>
+            <li><a href="https://github.com/HemanthSreenivas#experience">PromptIQ experience <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Hemanth S Vas · Bengaluru, India</p>
+      <nav class="footer-links" aria-label="Contact links">
+        <a href="https://www.linkedin.com/in/hemanth-s-vas-0196b9270/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/HemanthSreenivas">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
