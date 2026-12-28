@@ -190,8 +190,11 @@ footer{background:#251f34;color:var(--base)}
 footer h2{font-size:clamp(3.8rem,8vw,7.5rem);margin-top:16px}
 footer :is(h2 span,.kicker,.end a:hover){color:#c9fa8b}
 footer p{font-size:clamp(1.1rem,1.6vw,1.55rem);line-height:1.45;max-width:43ch;letter-spacing:-.025em}
-footer .btn{margin-top:24px;background:#c9fa8b;color:var(--ink)}
+.footer-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:24px}
+footer .btn{background:#c9fa8b;color:var(--ink)}
 footer .btn:hover{background:#deffb9}
+.footer-email{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.footer-email:hover{color:#c9fa8b}
 footer :focus-visible{outline-color:#c9fa8b}
 .end{gap:28px;padding:25px 0;border-top:1px solid #ffffff44;font-size:.91rem}
 .end span{margin-right:auto}
