@@ -1,73 +1,43 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#18121f">
-  <title>Medical Search Engine | Hemanth S Vas</title>
-  <meta name="description" content="I built a search API that can cite retrieved PubMed passages and decline when its evidence is too weak.">
-  <link rel="canonical" href="https://hemanthsreenivas.github.io/medical-search-engine.html">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Medical Search Engine | Hemanth S Vas">
-  <meta property="og:description" content="I built a search API that can cite retrieved PubMed passages and decline when its evidence is too weak.">
-  <meta property="og:url" content="https://hemanthsreenivas.github.io/medical-search-engine.html">
-  <meta property="og:image" content="https://hemanthsreenivas.github.io/hemanth.jpg">
-  <link rel="stylesheet" href="styles.css">
-  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5ed">
+<title>Medical Search Engine | Hemanth S Vas</title>
+<meta name="description" content="I built a search API that can cite retrieved PubMed passages and decline when its evidence is too weak.">
+<link rel="canonical" href="https://hemanthsreenivas.github.io/medical-search-engine.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Medical Search Engine | Hemanth S Vas">
+<meta property="og:description" content="I built a search API that can cite retrieved PubMed passages and decline when its evidence is too weak.">
+<meta property="og:url" content="https://hemanthsreenivas.github.io/medical-search-engine.html">
+<meta property="og:image" content="https://hemanthsreenivas.github.io/hemanth.jpg">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=2">
+<script defer src="motion.js?v=2"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="wordmark" href="./" aria-label="Hemanth S Vas, home">HEMANTH<span>.</span></a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="./#work">Work</a>
-        <a href="./#experience">Experience</a>
-        <a href="./#writing">Writing</a>
-        <a href="https://github.com/HemanthSreenivas">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
-  <main class="story wrap" id="main">
-    <article>
-      <header class="story-header">
-        <a href="./#work" class="text-link"><span aria-hidden="true">←</span> Selected work</a>
-        <p class="eyebrow">Independent project / Open source</p>
-        <h1>Medical Search Engine</h1>
-        <p class="dek">I built a search API that can cite retrieved PubMed passages and decline when its evidence is too weak.</p>
-      </header>
-      <div class="story-meta">
-        <p><span>Period</span> Portfolio project</p>
-        <p><span>Tools</span> Python, FastAPI, PostgreSQL, pgvector, PubMedBERT</p>
-      </div>
-      <div class="story-grid">
-        <div class="story-body">
-          <section>
-            <h2>The retrieval decision</h2>
-            <p>I paired lexical search with embedding-based retrieval because exact terms and paraphrases stress different parts of the search stack. I fused the candidate ranks and used a cross-encoder to rerank the results.</p>
-          </section>
-          <section>
-            <h2>The answer boundary</h2>
-            <p>I indexed 1,944 PubMed documents. The generation step links claims to retrieved passages and validates citation labels. The evaluation set includes deliberately unsupported questions so the system can be tested on when to decline.</p>
-          </section>
-        </div>
-        <aside class="story-aside">
-          <h2>Project links</h2>
-          <ul>
-            <li><a href="https://github.com/HemanthSreenivas/Medical-Search-Engine">Medical Search Engine repository <span aria-hidden="true">↗</span></a></li>
-          </ul>
-        </aside>
-      </div>
-    </article>
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>Hemanth S Vas · Bengaluru, India</p>
-      <nav class="footer-links" aria-label="Contact links">
-        <a href="https://www.linkedin.com/in/hemanth-s-vas-0196b9270/">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/HemanthSreenivas">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </footer>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap top"><a class="brand" href="./" aria-label="Hemanth S Vas home"><svg viewBox="0 0 34 34" fill="currentColor" aria-hidden="true"><path d="M1 9 17 1l16 8-16 8zM1 17l4.7-2.4L17 20.3l11.3-5.7L33 17l-16 8zM1 25l4.7-2.4L17 28.3l11.3-5.7L33 25l-16 8z"/></svg>Hemanth<span>.</span></a>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="./#work">Work</a><a href="./#experience">Experience</a><a href="./#writing">Writing</a><a href="https://github.com/HemanthSreenivas">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<a class="contact-link" href="#contact">Get in touch <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button class="menu" aria-label="Open menu" aria-controls="nav" aria-expanded="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg></button></div></header>
+<main id="main">
+<article class="wrap reader">
+<a href="./#work" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Selected work</a>
+<div class="eyeline kicker">Independent project / Open source</div><h1>Medical Search Engine<span>.</span></h1>
+<p class="dek">I built a search API that can cite retrieved PubMed passages and decline when its evidence is too weak.</p>
+<div class="reading"><aside><div><div class="kicker">Portfolio project</div><p>Python, FastAPI, PostgreSQL, pgvector, PubMedBERT</p></div><div><div class="kicker">Project links</div><a href="https://github.com/HemanthSreenivas/Medical-Search-Engine">Medical Search Engine repository <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/HemanthSreenivas/Medical-Search-Engine#testing-and-evaluation">Evaluation setup <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="try" hidden href="#demo">Try the example <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a></div></aside>
+<div class="prose"><section id="demo" class="demo blue" hidden><div class="kicker">Interactive example</div>
+<h2>Test the evidence checks</h2><p>Try the search API’s decision rules with sample scores and two available passages, E1 and E2. This is a local simulation with no live medical results.</p><div class="inputs"><label for="score">Top cosine similarity <output id="cosine" for="score">0.62</output></label><input id="score" type="range" min="0" max="100" step="1" value="62">
+<label for="citation">Citation in the proposed response</label><select id="citation"><option value="1">E1 · retrieved</option><option value="2">E2 · retrieved</option><option value="3">E3 · missing</option></select></div><p class="outcome" role="status"></p></section><section><h2>The retrieval decision</h2><p>I paired lexical search with embedding-based retrieval because exact terms and paraphrases stress different parts of the search stack. I fused the candidate ranks and used a cross-encoder to rerank the results.</p></section><section><h2>The answer boundary</h2><p>I indexed 1,944 PubMed documents. The generation step links claims to retrieved passages and validates citation labels. The evaluation set includes deliberately unsupported questions so the system can be tested on when to decline.</p></section><section><h2>Testing the boundary</h2><p>I included three deliberately unsupported questions in a 13-question evaluation. The system declined all three. That small evaluation is a regression check, and I’d want a much larger and more varied set before drawing broad conclusions.</p></section><a class="related" href="evidence-checks.html"><span class="kicker">From my notebook</span><strong>When should a search engine decline to answer? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></strong></a>
+<a class="textlink" href="./#work"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Back to selected work</a></div></div></article>
+</main>
+<footer id="contact"><div class="wrap">
+<div class="footer-main"><div><div class="kicker">Bengaluru, India</div><h2>Let’s talk<span>.</span></h2></div>
+<div><p>I’m open to full-time roles as an AI Engineer, Forward Deployed Engineer (FDE) or Software Development Engineer (SDE).</p>
+<a href="https://www.linkedin.com/in/hemanth-s-vas-0196b9270/" class="btn">Connect on LinkedIn <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+<div class="end"><span>© Hemanth S Vas</span><a href="https://github.com/HemanthSreenivas">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#main">Back to top <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a></div>
+</div></footer>
+</body></html>

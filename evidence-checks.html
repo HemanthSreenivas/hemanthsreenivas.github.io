@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5ed">
+<title>When should a search engine decline to answer? | Hemanth S Vas</title>
+<meta name="description" content="A search engine can almost always return its closest match. The closest match can still be a long way from what the reader asked.">
+<link rel="canonical" href="https://hemanthsreenivas.github.io/evidence-checks.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When should a search engine decline to answer? | Hemanth S Vas">
+<meta property="og:description" content="A search engine can almost always return its closest match. The closest match can still be a long way from what the reader asked.">
+<meta property="og:url" content="https://hemanthsreenivas.github.io/evidence-checks.html">
+<meta property="og:image" content="https://hemanthsreenivas.github.io/hemanth.jpg">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=2">
+<script defer src="motion.js?v=2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap top"><a class="brand" href="./" aria-label="Hemanth S Vas home"><svg viewBox="0 0 34 34" fill="currentColor" aria-hidden="true"><path d="M1 9 17 1l16 8-16 8zM1 17l4.7-2.4L17 20.3l11.3-5.7L33 17l-16 8zM1 25l4.7-2.4L17 28.3l11.3-5.7L33 25l-16 8z"/></svg>Hemanth<span>.</span></a>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="./#work">Work</a><a href="./#experience">Experience</a><a href="./#writing">Writing</a><a href="https://github.com/HemanthSreenivas">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<a class="contact-link" href="#contact">Get in touch <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button class="menu" aria-label="Open menu" aria-controls="nav" aria-expanded="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg></button></div></header>
+<main id="main">
+<article class="wrap reader">
+<a href="./#writing" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Writing</a>
+<div class="eyeline kicker">Writing / AI engineering</div><h1>When should a search engine decline to answer?</h1>
+<p class="dek">A search engine can almost always return its closest match. The closest match can still be a long way from what the reader asked.</p>
+<div class="reading"><aside><div><div class="kicker">Related case study</div><a href="medical-search-engine.html">Medical Search Engine <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></aside>
+<div class="prose"><section><h2>Look at two rankings</h2><p>In Medical Search Engine I use PostgreSQL full-text search for exact language and PubMedBERT embeddings for related wording. I combine the rankings and rerank the candidates against the question. That gives the model a smaller set of passages to work with.</p><p>There’s a catch. The first result has rank one even when every result is poor. I need a separate test for whether there’s enough evidence to continue.</p></section><section><h2>Stop before generation</h2><p>The service can decline before it calls a language model. One check uses the best cosine similarity from retrieval. Below 0.45, it stops. That threshold belongs to this setup. I’d evaluate it again if I changed the encoder or corpus.</p><p>The model can also decline after it reads the passages. If it does answer, the API checks each citation label against the passages it supplied. A label that points outside that set fails validation.</p></section><section><h2>A real citation can still be wrong</h2><p>A valid label proves that the passage exists in the result set. It says nothing about whether the passage supports the claim. That’s why I’d evaluate citation validity and claim support separately.</p><p>I included deliberately unsupported questions in the evaluation set. I want to see where the system stays quiet, and which useful questions it turns away in the process.</p></section>
+<a class="textlink" href="./#writing"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Back to writing</a></div></div></article>
+</main>
+<footer id="contact"><div class="wrap">
+<div class="footer-main"><div><div class="kicker">Bengaluru, India</div><h2>Let’s talk<span>.</span></h2></div>
+<div><p>I’m open to full-time roles as an AI Engineer, Forward Deployed Engineer (FDE) or Software Development Engineer (SDE).</p>
+<a href="https://www.linkedin.com/in/hemanth-s-vas-0196b9270/" class="btn">Connect on LinkedIn <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+<div class="end"><span>© Hemanth S Vas</span><a href="https://github.com/HemanthSreenivas">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#main">Back to top <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a></div>
+</div></footer>
+</body></html>

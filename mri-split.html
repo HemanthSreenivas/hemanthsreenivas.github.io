@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5ed">
+<title>What I’d change about my first MRI classifier | Hemanth S Vas</title>
+<meta name="description" content="I started with 253 images and spent most of my time thinking about the model. Looking back at the notebook, the first thing I’d change happens before training starts.">
+<link rel="canonical" href="https://hemanthsreenivas.github.io/mri-split.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What I’d change about my first MRI classifier | Hemanth S Vas">
+<meta property="og:description" content="I started with 253 images and spent most of my time thinking about the model. Looking back at the notebook, the first thing I’d change happens before training starts.">
+<meta property="og:url" content="https://hemanthsreenivas.github.io/mri-split.html">
+<meta property="og:image" content="https://hemanthsreenivas.github.io/hemanth.jpg">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=2">
+<script defer src="motion.js?v=2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap top"><a class="brand" href="./" aria-label="Hemanth S Vas home"><svg viewBox="0 0 34 34" fill="currentColor" aria-hidden="true"><path d="M1 9 17 1l16 8-16 8zM1 17l4.7-2.4L17 20.3l11.3-5.7L33 17l-16 8zM1 25l4.7-2.4L17 28.3l11.3-5.7L33 25l-16 8z"/></svg>Hemanth<span>.</span></a>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="./#work">Work</a><a href="./#experience">Experience</a><a href="./#writing">Writing</a><a href="https://github.com/HemanthSreenivas">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<a class="contact-link" href="#contact">Get in touch <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button class="menu" aria-label="Open menu" aria-controls="nav" aria-expanded="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg></button></div></header>
+<main id="main">
+<article class="wrap reader">
+<a href="./#writing" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Writing</a>
+<div class="eyeline kicker">Writing / College ML</div><h1>What I’d change about my first MRI classifier<span>.</span></h1>
+<p class="dek">I started with 253 images and spent most of my time thinking about the model. Looking back at the notebook, the first thing I’d change happens before training starts.</p>
+<div class="reading"><aside><div><div class="kicker">Related case study</div><a href="brain-tumor-detector.html">Brain Tumor Detector <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></aside>
+<div class="prose"><section><h2>More images, fewer independent examples</h2><p>I cropped the scans to the region of interest, resized them and generated variations to make the small dataset easier to train on. My notebook then loaded the augmented images and split them into separate sets.</p><p>Imagine turning one image a few degrees and saving it next to the original. A random split could put one copy in training and the other in validation. The model would see a familiar scan on a test that’s supposed to measure how it handles a new one.</p></section><section><h2>Change the order</h2><p>Now I’d split the original files first. Where patient identifiers exist, I’d keep every scan from one patient in the same group. Then I’d apply random transformations to the training set alone and keep the final test set untouched.</p><p>I’d also save the split as a file. That way, the small CNN, ResNet50 and VGG-16 would all face the same examples when I compared them.</p></section><section><h2>What the curve can tell me</h2><p>The original training curve still tells me how the optimisation went. It can’t settle the question of how well the model generalises to new patients. I keep it in the case study because the evaluation design was the most useful lesson in this college experiment.</p></section>
+<a class="textlink" href="./#writing"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Back to writing</a></div></div></article>
+</main>
+<footer id="contact"><div class="wrap">
+<div class="footer-main"><div><div class="kicker">Bengaluru, India</div><h2>Let’s talk<span>.</span></h2></div>
+<div><p>I’m open to full-time roles as an AI Engineer, Forward Deployed Engineer (FDE) or Software Development Engineer (SDE).</p>
+<a href="https://www.linkedin.com/in/hemanth-s-vas-0196b9270/" class="btn">Connect on LinkedIn <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+<div class="end"><span>© Hemanth S Vas</span><a href="https://github.com/HemanthSreenivas">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#main">Back to top <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a></div>
+</div></footer>
+</body></html>
